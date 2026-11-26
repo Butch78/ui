@@ -40,6 +40,7 @@ A component that doesn't need an instance, such as `Switch`, is a plain view fun
 - [DatePicker](src/DatePicker.ts): a `DateField` input with a popup `Calendar`, with controlled value, open state and displayed month.
 - [Dialog](src/Dialog.ts): a popup in the top layer whose open state lives in your Model, as a modal, a focus trap or a non-modal panel, with `DialogTrigger` to open it from another component. With `topLayer: false` it renders in place instead, as a non-modal panel inside the element the view puts it in.
 - [DirectionProvider](src/DirectionProvider.ts): tells the components inside it whether text runs left to right or right to left, so their arrow keys follow it.
+- [DragArea](src/DragArea.ts): drag and drop by pointer, touch and keyboard. Items drop on zones or move within sortable lists, by the whole item or a handle, with a preview or the item itself following the pointer. Panes scroll near their edges, and a live region says what happens. `dragAreaReorder` turns a drop into a list's new order.
 - [Drawer](src/Drawer.ts): a `Dialog` that slides in from an edge of the screen. A swipe toward that edge dismisses it once it travels far enough or is released fast enough. It has snap points, drawers nested in one another, and swipe areas that open it.
 - [DrawerProvider](src/Drawer.ts): scales the page behind the drawers inside it while one is open, as a native sheet does.
 - [Field](src/Field.ts): a label, a description and an error for a form control or a group of them, such as a range slider, with its validity, touched and focused state.
